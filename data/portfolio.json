@@ -1,0 +1,574 @@
+{
+  "settings": {
+    "siteTitle": "Prekshita Khachane | AI/ML Engineer | Generative AI, LLMs & RAG Portfolio",
+    "siteDescription": "Portfolio of Prekshita Khachane — AI/ML Engineer specializing in Machine Learning, Generative AI, LLMs, RAG, NLP, Python, SQL, FastAPI, and Microsoft Azure.",
+    "keywords": "Prekshita Khachane, AI ML Engineer, Machine Learning, Generative AI, LLM, RAG, NLP, Python, SQL, FastAPI, Azure, Data Scientist, Pune, portfolio, resume",
+    "author": "Prekshita Khachane",
+    "defaultTheme": "dark",
+    "theme": {
+      "primaryColor": "#3b82f6",
+      "secondaryColor": "#a855f7",
+      "accentColor": "#00d4ff"
+    },
+    "enableAnimations": true,
+    "showResumeButton": true,
+    "footerTagline": "“Transforming complex data and documents into practical, production-ready AI solutions.”",
+    "copyright": "© 2026 PREKSHITA KHACHANE. All Rights Reserved.",
+    "builtWithText": "Built with React, Vite & JSON",
+    "sections": {
+      "hero": true,
+      "about": true,
+      "aiPipeline": true,
+      "skills": true,
+      "experience": true,
+      "projects": true,
+      "education": true,
+      "certifications": true,
+      "achievements": false,
+      "services": true,
+      "opportunities": true,
+      "contact": true
+    }
+  },
+  "navigation": {
+    "desktop": [
+      { "id": "home", "label": "Home" },
+      { "id": "about", "label": "About" },
+      { "id": "skills", "label": "Skills" },
+      { "id": "experience", "label": "Experience" },
+      { "id": "projects", "label": "Projects" },
+      { "id": "education", "label": "Education" },
+      { "id": "certifications", "label": "Certifications" },
+      { "id": "contact", "label": "Contact" }
+    ],
+    "drawer": [
+      { "id": "home", "label": "Home" },
+      { "id": "about", "label": "About" },
+      { "id": "skills", "label": "Skills" },
+      { "id": "experience", "label": "Experience" },
+      { "id": "projects", "label": "Projects" },
+      { "id": "education", "label": "Education" },
+      { "id": "certifications", "label": "Certifications" },
+      { "id": "services", "label": "Services" },
+      { "id": "contact", "label": "Contact" }
+    ],
+    "bottomNav": [
+      { "id": "home", "label": "Home", "icon": "bi-house-door" },
+      { "id": "about", "label": "About", "icon": "bi-person" },
+      { "id": "skills", "label": "Skills", "icon": "bi-sliders" },
+      { "id": "projects", "label": "Projects", "icon": "bi-folder2-open" },
+      { "id": "contact", "label": "Contact", "icon": "bi-envelope" }
+    ]
+  },
+  "profile": {
+    "fullName": "PREKSHITA KHACHANE",
+    "brandInitial": "P",
+    "designation": "AI/ML Engineer",
+    "roles": [
+      "AI/ML Engineer",
+      "Generative AI Developer",
+      "LLM & RAG Specialist",
+      "Data Scientist"
+    ],
+    "tagline": "AI/ML ENGINEER | GENERATIVE AI | LLMs | RAG | PYTHON | SQL",
+    "footerRole": "AI/ML Engineer | Generative AI | LLMs | RAG | Python | SQL",
+    "headline": "“Building Intelligent Solutions with Machine Learning, LLMs & RAG.”",
+    "intro": "AI/ML professional with hands-on experience across Machine Learning, Natural Language Processing (NLP), Generative AI, Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG). Experienced in building end-to-end ML workflows, FastAPI REST APIs, and NVIDIA Deep Map data validation pipelines.",
+    "availability": true,
+    "availabilityText": "Open to AI/ML Engineer & GenAI roles",
+    "email": "prekshitavpatil@gmail.com",
+    "phone": "+91 9987509898",
+    "phoneRaw": "+919987509898",
+    "whatsapp": "919987509898",
+    "whatsappDefaultMessage": "Hello Prekshita Khachane, I reviewed your portfolio and would like to discuss an AI/ML opportunity.",
+    "emailDefaultSubject": "AI/ML Opportunity — Portfolio Enquiry",
+    "location": "Pune, Maharashtra, India",
+    "websiteUrl": "https://prekshitakhachane.github.io/",
+    "profileImage": "",
+    "resumeFile": "assets/documents/Prekshita_Khachane_Resume.pdf",
+    "resumeFileName": "Prekshita_Khachane_Resume.pdf",
+    "coreStack": [
+      { "label": "Generative AI", "icon": "bi bi-stars" },
+      { "label": "Machine Learning", "icon": "bi bi-cpu" },
+      { "label": "LLMs", "icon": "bi bi-chat-square-quote" },
+      { "label": "RAG", "icon": "bi bi-search" },
+      { "label": "Python", "icon": "devicon-python-plain colored" },
+      { "label": "SQL", "icon": "bi bi-database" },
+      { "label": "FastAPI", "icon": "devicon-fastapi-plain colored" },
+      { "label": "Azure", "icon": "devicon-azure-plain colored" }
+    ],
+    "heroChips": [
+      { "label": "Python", "icon": "devicon-python-plain colored" },
+      { "label": "LLMs", "icon": "bi bi-stars" },
+      { "label": "RAG", "icon": "bi bi-search" },
+      { "label": "FastAPI", "icon": "devicon-fastapi-plain colored" },
+      { "label": "Azure", "icon": "devicon-azure-plain colored" }
+    ]
+  },
+  "socialLinks": [
+    {
+      "id": "github",
+      "name": "GitHub",
+      "url": "https://github.com/prekshitakhachane",
+      "icon": "bi-github",
+      "enabled": true,
+      "contactValue": "github.com/prekshitakhachane"
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/prekshita-khachane-152165167",
+      "icon": "bi-linkedin",
+      "enabled": true,
+      "contactValue": "Prekshita Khachane"
+    },
+    {
+      "id": "whatsapp",
+      "name": "WhatsApp",
+      "url": "",
+      "icon": "bi-whatsapp",
+      "enabled": true,
+      "isWhatsApp": true
+    },
+    {
+      "id": "email",
+      "name": "Email",
+      "url": "",
+      "icon": "bi-envelope",
+      "enabled": true,
+      "isEmail": true
+    }
+  ],
+  "about": {
+    "eyebrow": "Executive Summary",
+    "heading": "About",
+    "headingHighlight": "Me",
+    "paragraphs": [
+      "AI/ML professional with experience and hands-on project exposure across Machine Learning, Natural Language Processing (NLP), Generative AI, Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG). Skilled in Python, SQL, data preprocessing, feature engineering, model training and evaluation, document intelligence, embeddings, and semantic retrieval.",
+      "Experienced in developing ML workflows and integrating AI capabilities through FastAPI REST APIs, alongside NVIDIA Deep Map data annotation, labelling, and quality validation for road and traffic-related map attributes.",
+      "Familiar with LangChain, LangGraph, vector databases (FAISS, ChromaDB), and Microsoft Azure — focused on delivering reliable, production-ready AI solutions for real-world business problems."
+    ],
+    "stats": [
+      { "value": 4, "suffix": "+", "label": "Key Projects" },
+      { "value": 25, "suffix": "+", "label": "Core Skills" },
+      { "value": 2, "suffix": "+", "label": "Roles" },
+      { "value": 2, "suffix": "+", "label": "Certifications" }
+    ],
+    "highlights": [
+      { "label": "Machine Learning & NLP", "icon": "bi-cpu" },
+      { "label": "Generative AI & LLMs", "icon": "bi-stars" },
+      { "label": "RAG & Document Intelligence", "icon": "bi-search" },
+      { "label": "Python, SQL & FastAPI", "icon": "bi-code-slash" },
+      { "label": "Azure & Data Pipelines", "icon": "bi-cloud-arrow-up" },
+      { "label": "NVIDIA Deep Map Validation", "icon": "bi-map" }
+    ],
+    "aiPipeline": {
+      "eyebrow": "Architecture",
+      "title": "RAG & Document Intelligence",
+      "titleHighlight": "Workflow",
+      "description": "End-to-end Retrieval-Augmented Generation (RAG) architecture used to transform unstructured documents into accurate, context-grounded LLM responses.",
+      "stages": [
+        { "label": "Document", "icon": "bi-file-earmark-text" },
+        { "label": "Chunking", "icon": "bi-scissors" },
+        { "label": "Embeddings", "icon": "bi-diagram-2" },
+        { "label": "Retrieval", "icon": "bi-search" },
+        { "label": "LLM Response", "icon": "bi-chat-square-quote" }
+      ]
+    }
+  },
+  "skills": {
+    "eyebrow": "Technical Stack",
+    "heading": "Technical",
+    "headingHighlight": "Skills",
+    "subtitle": "Organized overview of programming languages, ML/GenAI frameworks, vector databases, cloud tooling, and mapping platforms.",
+    "categories": [
+      {
+        "title": "Programming & Data",
+        "icon": "bi-code-slash",
+        "items": [
+          { "name": "Python", "icon": "devicon-python-plain colored" },
+          { "name": "SQL", "icon": "bi bi-database" },
+          { "name": "Pandas", "icon": "devicon-pandas-original colored" },
+          { "name": "NumPy", "icon": "devicon-numpy-original colored" }
+        ]
+      },
+      {
+        "title": "Machine Learning",
+        "icon": "bi-cpu",
+        "items": [
+          { "name": "Scikit-learn", "icon": "devicon-scikitlearn-plain colored" },
+          { "name": "TensorFlow", "icon": "devicon-tensorflow-original colored" },
+          { "name": "XGBoost", "icon": "bi bi-lightning-charge-fill" },
+          { "name": "Feature Engineering", "icon": "bi bi-gear" },
+          { "name": "Model Training", "icon": "bi bi-cpu-fill" },
+          { "name": "Model Evaluation", "icon": "bi bi-graph-up-arrow" }
+        ]
+      },
+      {
+        "title": "Generative AI & LLM",
+        "icon": "bi-stars",
+        "items": [
+          { "name": "Generative AI", "icon": "bi bi-stars" },
+          { "name": "LLMs", "icon": "bi bi-chat-square-quote" },
+          { "name": "RAG", "icon": "bi bi-search" },
+          { "name": "Prompt Engineering", "icon": "bi bi-pencil-square" },
+          { "name": "Embeddings", "icon": "bi bi-diagram-2" },
+          { "name": "Transformers", "icon": "bi bi-cpu" }
+        ]
+      },
+      {
+        "title": "NLP & Retrieval",
+        "icon": "bi-chat-square-text",
+        "items": [
+          { "name": "Natural Language Processing", "icon": "bi bi-chat-dots" },
+          { "name": "Text Preprocessing", "icon": "bi bi-type" },
+          { "name": "Semantic Search", "icon": "bi bi-search-heart" },
+          { "name": "Vector Search", "icon": "bi bi-arrow-left-right" },
+          { "name": "Document Chunking", "icon": "bi bi-scissors" },
+          { "name": "Contextual Retrieval", "icon": "bi bi-layers" }
+        ]
+      },
+      {
+        "title": "AI Frameworks & APIs",
+        "icon": "bi-diagram-3",
+        "items": [
+          { "name": "LangChain", "icon": "bi bi-link-45deg" },
+          { "name": "LangGraph", "icon": "bi bi-diagram-3" },
+          { "name": "FastAPI", "icon": "devicon-fastapi-plain colored" },
+          { "name": "REST APIs", "icon": "bi bi-hdd-network" }
+        ]
+      },
+      {
+        "title": "Vector Databases",
+        "icon": "bi-search",
+        "items": [
+          { "name": "FAISS", "icon": "bi bi-search" },
+          { "name": "ChromaDB", "icon": "bi bi-database-fill" }
+        ]
+      },
+      {
+        "title": "Cloud & Data Engineering",
+        "icon": "bi-cloud-arrow-up",
+        "items": [
+          { "name": "Microsoft Azure", "icon": "devicon-azure-plain colored" },
+          { "name": "ETL/ELT", "icon": "bi bi-arrow-repeat" },
+          { "name": "Data Pipelines", "icon": "bi bi-diagram-2-fill" },
+          { "name": "SQL", "icon": "bi bi-database" }
+        ]
+      },
+      {
+        "title": "Tools & Analytics",
+        "icon": "bi-tools",
+        "items": [
+          { "name": "Git", "icon": "devicon-git-plain colored" },
+          { "name": "GitHub", "icon": "devicon-github-original colored" },
+          { "name": "Docker", "icon": "devicon-docker-plain colored" },
+          { "name": "Postman", "icon": "bi bi-send-fill" },
+          { "name": "Power BI", "icon": "bi bi-bar-chart-line-fill" },
+          { "name": "Tableau", "icon": "bi bi-graph-up" }
+        ]
+      },
+      {
+        "title": "Mapping & Annotation",
+        "icon": "bi-map",
+        "items": [
+          { "name": "NVIDIA Deep Map", "icon": "bi bi-geo-alt-fill" },
+          { "name": "MET", "icon": "bi bi-tools" },
+          { "name": "Road & Boundary Annotation", "icon": "bi bi-signpost-2" },
+          { "name": "Road Markings", "icon": "bi bi-dash-lg" },
+          { "name": "Speed Attributes", "icon": "bi bi-speedometer2" },
+          { "name": "Traffic Signs & Signals", "icon": "bi bi-signpost" },
+          { "name": "Radar/Camera Data", "icon": "bi bi-broadcast" }
+        ]
+      }
+    ]
+  },
+  "experience": {
+    "eyebrow": "Career History",
+    "heading": "Professional",
+    "headingHighlight": "Experience",
+    "items": [
+      {
+        "role": "Associate Process Executive",
+        "company": "upGrad (Client: NVIDIA)",
+        "startDate": "Aug 2026",
+        "endDate": "Present",
+        "current": true,
+        "project": "NVIDIA Deep Map Project",
+        "responsibilities": [
+          "Performed map data annotation, labelling and validation across datasets from multiple countries.",
+          "Used the MET tool for map-based annotation and quality validation.",
+          "Worked on road networks, boundaries, road markings, speed limits, traffic signs and traffic signals.",
+          "Developed Python scripts to automate annotation data processing and validation tasks.",
+          "Used Python, Pandas and NumPy to process structured mapping datasets and perform data-quality checks.",
+          "Implemented Python logic to identify missing values, duplicate records and invalid road attributes.",
+          "Generated validation reports to support annotation quality monitoring and data consistency.",
+          "Reviewed and corrected labelled datasets to maintain accuracy and quality standards."
+        ]
+      },
+      {
+        "role": "Junior Data Scientist",
+        "company": "Incif Technology",
+        "startDate": "Aug 2022",
+        "endDate": "Sep 2023",
+        "current": false,
+        "project": "AI/ML & RAG-Based Document Intelligence Platform",
+        "responsibilities": [
+          "Worked on end-to-end machine learning workflows, including data preprocessing, feature engineering, model training, validation, and evaluation.",
+          "Developed RAG-based document question-answering workflows using LLMs, embeddings, and contextual retrieval.",
+          "Worked on document ingestion, text chunking, embedding generation, and semantic retrieval processes.",
+          "Applied Python, Pandas, NumPy, Scikit-learn, and NLP techniques in AI/ML workflows.",
+          "Built and integrated FastAPI REST endpoints to support model inference and AI/ML application workflows."
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Portfolio",
+    "heading": "Key",
+    "headingHighlight": "Projects",
+    "subtitle": "Production-focused Machine Learning, NLP, Generative AI (RAG), and SQL analytics projects.",
+    "items": [
+      {
+        "id": "churn",
+        "title": "Customer Churn Prediction API",
+        "category": "Machine Learning",
+        "icon": "bi-graph-down-arrow",
+        "description": "Developed a machine learning model to predict customer churn and exposed real-time inference via FastAPI REST APIs.",
+        "technologies": [
+          { "name": "Python", "icon": "devicon-python-plain colored" },
+          { "name": "Pandas", "icon": "devicon-pandas-original colored" },
+          { "name": "NumPy", "icon": "devicon-numpy-original colored" },
+          { "name": "Scikit-learn", "icon": "devicon-scikitlearn-plain colored" },
+          { "name": "FastAPI", "icon": "devicon-fastapi-plain colored" }
+        ],
+        "contributions": [
+          "Developed a machine learning model to predict customer churn.",
+          "Performed data preprocessing, feature engineering and model evaluation.",
+          "Integrated the trained model with FastAPI REST APIs.",
+          "Generated customer churn predictions through API requests."
+        ],
+        "image": "",
+        "githubUrl": "",
+        "demoUrl": "",
+        "featured": true
+      },
+      {
+        "id": "sentiment",
+        "title": "Twitter Sentiment Analysis",
+        "category": "NLP",
+        "icon": "bi-chat-square-text",
+        "description": "Developed an NLP model to classify tweets into positive, negative, or neutral sentiments using TF-IDF and Scikit-learn.",
+        "technologies": [
+          { "name": "Python", "icon": "devicon-python-plain colored" },
+          { "name": "NLP", "icon": "bi bi-chat-square-quote" },
+          { "name": "TF-IDF", "icon": "bi bi-type" },
+          { "name": "Scikit-learn", "icon": "devicon-scikitlearn-plain colored" }
+        ],
+        "contributions": [
+          "Developed an NLP model to classify tweets as positive, negative or neutral.",
+          "Performed text cleaning, preprocessing and tokenization.",
+          "Applied TF-IDF for text feature extraction.",
+          "Analysed sentiment patterns from social media data."
+        ],
+        "image": "",
+        "githubUrl": "",
+        "demoUrl": "",
+        "featured": true
+      },
+      {
+        "id": "docintel",
+        "title": "AI Document Insight Generator",
+        "category": "Generative AI & RAG",
+        "icon": "bi-file-earmark-text",
+        "description": "Developed a document-based AI question-answering solution using RAG, embeddings, semantic search, and LLMs.",
+        "technologies": [
+          { "name": "Python", "icon": "devicon-python-plain colored" },
+          { "name": "GenAI", "icon": "bi bi-stars" },
+          { "name": "LLM", "icon": "bi bi-chat-square-quote" },
+          { "name": "RAG", "icon": "bi bi-search" },
+          { "name": "Embeddings", "icon": "bi bi-diagram-2" },
+          { "name": "Semantic Search", "icon": "bi bi-search-heart" }
+        ],
+        "contributions": [
+          "Developed a document-based AI question-answering solution using RAG.",
+          "Implemented document extraction, chunking and embedding generation.",
+          "Used semantic search to retrieve relevant document content.",
+          "Integrated LLMs to generate context-aware responses."
+        ],
+        "image": "",
+        "githubUrl": "",
+        "demoUrl": "",
+        "featured": true
+      },
+      {
+        "id": "sqlsales",
+        "title": "SQL Sales Data Analysis",
+        "category": "Data Analysis",
+        "icon": "bi-database",
+        "description": "Analysed relational sales datasets using SQL joins, subqueries, and aggregations to identify business and product trends.",
+        "technologies": [
+          { "name": "SQL", "icon": "bi bi-database" },
+          { "name": "PostgreSQL", "icon": "devicon-postgresql-plain colored" },
+          { "name": "MySQL", "icon": "devicon-mysql-plain colored" }
+        ],
+        "contributions": [
+          "Analysed sales data to identify business trends and insights.",
+          "Used SQL joins, subqueries and aggregate functions.",
+          "Generated reports on sales performance and product trends.",
+          "Worked with relational databases to retrieve and analyse data."
+        ],
+        "image": "",
+        "githubUrl": "",
+        "demoUrl": "",
+        "featured": true
+      }
+    ]
+  },
+  "education": {
+    "eyebrow": "Academic Background",
+    "heading": "Edu",
+    "headingHighlight": "cation",
+    "items": [
+      {
+        "degree": "M.Tech – Artificial Intelligence & Machine Learning",
+        "institution": "VIT Vellore",
+        "icon": "bi-mortarboard-fill"
+      },
+      {
+        "degree": "MCA – Computer Science",
+        "institution": "North Maharashtra University",
+        "icon": "bi-mortarboard"
+      },
+      {
+        "degree": "B.Sc – Computer Science",
+        "institution": "North Maharashtra University",
+        "icon": "bi-journal-bookmark"
+      }
+    ]
+  },
+  "certifications": {
+    "eyebrow": "Credentials",
+    "heading": "Certifi",
+    "headingHighlight": "cations",
+    "items": [
+      {
+        "name": "Data Science Certification",
+        "issuer": "Udemy",
+        "icon": "bi bi-bar-chart-line",
+        "credentialUrl": ""
+      },
+      {
+        "name": "Hackathon Participation",
+        "issuer": "VIT",
+        "icon": "bi bi-trophy",
+        "credentialUrl": ""
+      }
+    ]
+  },
+  "achievements": {
+    "eyebrow": "Milestones",
+    "heading": "Achieve",
+    "headingHighlight": "ments",
+    "items": []
+  },
+  "services": {
+    "eyebrow": "Capabilities",
+    "heading": "AI & Data Solutions",
+    "headingHighlight": "for Your Organization",
+    "subtitle": "Available for full-time AI/ML roles and technical consulting on Machine Learning, Generative AI, RAG, and FastAPI systems.",
+    "items": [
+      {
+        "title": "Machine Learning Solutions",
+        "description": "End-to-end ML workflows — data preprocessing, feature engineering, model training, evaluation and deployment-ready pipelines.",
+        "icon": "bi bi-cpu",
+        "waMessage": "Hello Prekshita Khachane, I'm interested in a Machine Learning solution. Could we discuss this?"
+      },
+      {
+        "title": "Generative AI Integration",
+        "description": "Integrating Generative AI capabilities into your existing applications and workflows using LLMs and prompt engineering.",
+        "icon": "bi bi-stars",
+        "waMessage": "Hello Prekshita Khachane, I'd like to integrate Generative AI into an application. Could we discuss this?"
+      },
+      {
+        "title": "LLM & RAG Applications",
+        "description": "Retrieval-Augmented Generation applications with embeddings, vector search and context-aware LLM responses.",
+        "icon": "bi bi-diagram-3",
+        "waMessage": "Hello Prekshita Khachane, I'm interested in an LLM / RAG based application. Could we discuss this?"
+      },
+      {
+        "title": "AI Document Intelligence",
+        "description": "Document ingestion, chunking, embedding generation and semantic search for intelligent document question answering.",
+        "icon": "bi bi-file-earmark-text",
+        "waMessage": "Hello Prekshita Khachane, I'm interested in an AI Document Intelligence solution. Could we discuss this?"
+      },
+      {
+        "title": "Python Development",
+        "description": "Custom Python development for data processing, validation automation and AI/ML-based application logic.",
+        "icon": "devicon-python-plain colored",
+        "isDevicon": true,
+        "waMessage": "Hello Prekshita Khachane, I need help with Python development. Could we discuss this?"
+      },
+      {
+        "title": "Data Analysis & SQL",
+        "description": "SQL-based data analysis, query optimisation and reporting to extract meaningful business insights from relational data.",
+        "icon": "bi bi-database",
+        "waMessage": "Hello Prekshita Khachane, I'm interested in data analysis and SQL work. Could we discuss this?"
+      },
+      {
+        "title": "FastAPI Development",
+        "description": "Building clean REST APIs with FastAPI to expose your Machine Learning models and AI workflows to production applications.",
+        "icon": "bi bi-hdd-network",
+        "waMessage": "Hello Prekshita Khachane, I'm interested in FastAPI development for an ML model. Could we discuss this?"
+      },
+      {
+        "title": "AI Proof of Concept Development",
+        "description": "Rapid AI proof-of-concept builds to validate ideas using practical, focused Machine Learning and Generative AI approaches.",
+        "icon": "bi bi-rocket-takeoff",
+        "waMessage": "Hello Prekshita Khachane, I'd like to discuss an AI Proof of Concept. Could we connect?"
+      }
+    ]
+  },
+  "opportunities": {
+    "eyebrow": "Hiring & Collaboration",
+    "heading": "Let's Build Something",
+    "headingHighlight": "Intelligent Together.",
+    "cards": [
+      {
+        "title": "Open to Full-Time Roles",
+        "icon": "bi-briefcase",
+        "roles": [
+          "AI/ML Engineer",
+          "Machine Learning Engineer",
+          "Generative AI Engineer",
+          "LLM / RAG Engineer",
+          "Junior Data Scientist",
+          "Azure Data Engineer"
+        ],
+        "ctaText": "Contact for Job Opportunities",
+        "waMessage": "Hello Prekshita Khachane, I visited your portfolio and would like to discuss a job opportunity with you."
+      },
+      {
+        "title": "Open to Consulting & Projects",
+        "icon": "bi-laptop",
+        "roles": [
+          "AI/ML Development",
+          "Generative AI Solutions",
+          "Document Intelligence (RAG)",
+          "Python & SQL Data Pipelines",
+          "FastAPI Integration"
+        ],
+        "ctaText": "Discuss a Project",
+        "waMessage": "Hello Prekshita Khachane, I visited your portfolio and would like to discuss a project with you."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Get in touch",
+    "heading": "Contact",
+    "headingHighlight": "Me",
+    "subtitle": "Available for AI/ML engineering roles, technical interviews, and collaborative projects.",
+    "formTitle": "Send a Message",
+    "formNote": "This form opens your default email application with the subject and message pre-filled. Nothing is submitted to a server — no backend is used on this site."
+  }
+}
